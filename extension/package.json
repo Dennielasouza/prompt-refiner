@@ -11,13 +11,13 @@
     "test:e2e": "node --import tsx --test --test-concurrency=1 test/e2e/*.e2e.ts"
   },
   "devDependencies": {
-    "@types/chrome": "^0.3.4",
+    "@types/chrome": "^0.3.10",
     "@types/jsdom": "^30.0.0",
-    "@types/node": "^26.6.4",
+    "@types/node": "^26.6.12",
     "esbuild": "^0.28.2",
-    "jsdom": "^29.1.1",
-    "playwright": "^1.63.0",
-    "tsx": "^4.23.15",
+    "jsdom": "^31.3.0",
+    "playwright": "^1.66.0",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2"
   },
   "license": "MIT"
